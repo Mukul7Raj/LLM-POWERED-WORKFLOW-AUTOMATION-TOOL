@@ -1,0 +1,20 @@
+{
+  "name": "llm-workflow-automation-tool",
+  "version": "0.1.0",
+  "description": "Minimal Node.js + TypeScript CLI for chaining OpenAI LLM workflow steps.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsx src/index.ts",
+    "test": "tsx --test src/runner.test.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "openai": "^4.77.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

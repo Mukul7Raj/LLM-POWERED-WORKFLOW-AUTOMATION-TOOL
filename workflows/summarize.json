@@ -1,0 +1,15 @@
+{
+  "name": "Summarize and Extract Action Items",
+  "model": "gpt-4o-mini",
+  "steps": [
+    {
+      "id": "summarize",
+      "system": "You are a concise technical assistant.",
+      "prompt": "Summarize the following text in 3 short bullet points:\n\n{{input}}"
+    },
+    {
+      "id": "actions",
+      "prompt": "Based on this summary, list concrete next action items:\n\n{{prev}}"
+    }
+  ]
+}
